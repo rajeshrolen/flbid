@@ -1,0 +1,1167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Bigbot\\Bigbot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\freelancerauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\freelancerauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\freelancerauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\freelancerauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ifreelancerauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ifreelancerauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\freelancerprojectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\freelancerprojectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\bidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\bidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\dbmodels\\bigbotcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\dbmodels\\bigbotcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\interface\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\interface\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\repositories\\skillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\repositories\\skillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\settingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\settingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\interface\\iskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\interface\\iskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\freelancerprojectsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\freelancerprojectsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ifreelancerprojectsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ifreelancerprojectsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\custommodal\\models\\freelancermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\custommodal\\models\\freelancermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\repositories\\loginrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\repositories\\loginrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\bidscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\bidscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\autobiddingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\autobiddingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\custommodal\\loginmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\custommodal\\loginmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\httpclients\\freelancerapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\httpclients\\freelancerapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\dbmodels\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\dbmodels\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\freelancerbidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\freelancerbidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\freelancerprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\freelancerprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\httpclients\\geminiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\httpclients\\geminiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\repositories\\freelancerprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\repositories\\freelancerprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\repositories\\freelancertokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\repositories\\freelancertokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\httpclients\\openaiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\httpclients\\openaiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|d:\\bigbot\\bigbot\\bigbot.api\\controllers\\lookupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5820D414-8FE9-46B0-87A9-8253503F9871}|Bigbot.API\\Bigbot.API.csproj|solutionrelative:bigbot.api\\controllers\\lookupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ibidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ibidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\openaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\openaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\freelancerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\freelancerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\services\\autobiddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\services\\autobiddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\isettingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\isettingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ilookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ilookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ifreelancerprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ifreelancerprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ifreelancerbidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ifreelancerbidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\ifreelancerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\ifreelancerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|d:\\bigbot\\bigbot\\bigbot.infrastructure\\interfaces\\iautobiddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C1EB5-37C0-4898-A30D-70F3A1F9FE99}|Bigbot.Infrastructure\\Bigbot.Infrastructure.csproj|solutionrelative:bigbot.infrastructure\\interfaces\\iautobiddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|d:\\bigbot\\bigbot\\bigbot.core\\dbmodels\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D576B4C0-755B-4A7B-94B8-DB5E854BD93C}|Bigbot.Core\\Bigbot.Core.csproj|solutionrelative:bigbot.core\\dbmodels\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FreelancerAuthController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\FreelancerAuthController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\FreelancerAuthController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\FreelancerAuthController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\FreelancerAuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIAwwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T06:13:28.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FreelancerProjectsController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\FreelancerProjectsController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\FreelancerProjectsController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\FreelancerProjectsController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\FreelancerProjectsController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAiwEgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T06:14:09.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:04:39.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IFreelancerAuthService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerAuthService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IFreelancerAuthService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerAuthService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IFreelancerAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:02:10.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FreelancerAuthService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerAuthService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\FreelancerAuthService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerAuthService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\FreelancerAuthService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAIA9wCsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:59:06.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Bigbot.API\\appsettings.json",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\appsettings.json",
+              "RelativeToolTip": "Bigbot.API\\appsettings.json",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T09:20:28.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BidService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\BidService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\BidService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\BidService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\BidService.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAtwIgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:58:42.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BigbotContext.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\DBModels\\BigbotContext.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\DBModels\\BigbotContext.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\DBModels\\BigbotContext.cs",
+              "RelativeToolTip": "Bigbot.Core\\DBModels\\BigbotContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:17:06.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:20:06.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Repositories\\ProjectRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\ProjectRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Repositories\\ProjectRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T07:52:28.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProjectService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IProjectService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IProjectService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IProjectService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:03:17.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProjectRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Interface\\IProjectRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Interface\\IProjectRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Interface\\IProjectRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Interface\\IProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T07:49:27.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SkillRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\SkillRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Repositories\\SkillRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\SkillRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Repositories\\SkillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:07:20.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\ProjectService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\ProjectService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\ProjectService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAkwFsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:27.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SkillService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\SkillService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\SkillService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\SkillService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\SkillService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:43.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SettingsService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\SettingsService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\SettingsService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\SettingsService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\SettingsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:36.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISkillRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Interface\\ISkillRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Interface\\ISkillRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Interface\\ISkillRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Interface\\ISkillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:06:50.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SkillsController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\SkillsController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\SkillsController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\SkillsController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\SkillsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:20:29.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FreelancerProjectSyncService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerProjectSyncService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\FreelancerProjectSyncService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerProjectSyncService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\FreelancerProjectSyncService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:36:15.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IFreelancerProjectSyncService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectSyncService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectSyncService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectSyncService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectSyncService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:35:02.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FreelancerModels.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\CustomModal\\Models\\FreelancerModels.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\CustomModal\\Models\\FreelancerModels.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\CustomModal\\Models\\FreelancerModels.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\CustomModal\\Models\\FreelancerModels.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAWwHYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:05:26.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAewAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:20:00.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ISkillService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ISkillService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\ISkillService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ISkillService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\ISkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:03:30.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAtwDUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:21:56.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginRepo.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\LoginRepo.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Repositories\\LoginRepo.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\LoginRepo.cs",
+              "RelativeToolTip": "Bigbot.Core\\Repositories\\LoginRepo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAtwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:57:47.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\HealthController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:13:22.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BidsController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\BidsController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\BidsController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\BidsController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\BidsController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAwwAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:16:27.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AutoBiddingController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\AutoBiddingController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\AutoBiddingController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\AutoBiddingController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\AutoBiddingController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:16:11.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginModal.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\CustomModal\\LoginModal.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\CustomModal\\LoginModal.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\CustomModal\\LoginModal.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\CustomModal\\LoginModal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:10:19.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\LoginService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\LoginService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\LoginService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\LoginService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAApwB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:43:13.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ILoginService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\ILoginService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ILoginService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:02:20.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Program.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Program.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Program.cs",
+              "RelativeToolTip": "Bigbot.API\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAtwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:22:05.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAnwBwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:16:44.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAvwBcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:35:24.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAvwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:50:18.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FreelancerApiClient.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\HttpClients\\FreelancerApiClient.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\HttpClients\\FreelancerApiClient.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\HttpClients\\FreelancerApiClient.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\HttpClients\\FreelancerApiClient.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T11:41:47.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\DBModels\\Skill.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\DBModels\\Skill.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\DBModels\\Skill.cs",
+              "RelativeToolTip": "Bigbot.Core\\DBModels\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T06:39:24.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FreelancerBidService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerBidService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\FreelancerBidService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerBidService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\FreelancerBidService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:59:10.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GeminiClient.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\HttpClients\\GeminiClient.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\HttpClients\\GeminiClient.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\HttpClients\\GeminiClient.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\HttpClients\\GeminiClient.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T12:58:57.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FreelancerProjectService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerProjectService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\FreelancerProjectService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerProjectService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\FreelancerProjectService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:15:59.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FreelancerProjectRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\FreelancerProjectRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Repositories\\FreelancerProjectRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\FreelancerProjectRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Repositories\\FreelancerProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:46:58.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FreelancerTokenRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\FreelancerTokenRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Repositories\\FreelancerTokenRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Repositories\\FreelancerTokenRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Repositories\\FreelancerTokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T11:14:58.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OpenAiClient.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\HttpClients\\OpenAiClient.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\HttpClients\\OpenAiClient.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\HttpClients\\OpenAiClient.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\HttpClients\\OpenAiClient.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:20:31.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "libman.json",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\libman.json",
+              "RelativeDocumentMoniker": "Bigbot.API\\libman.json",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\libman.json",
+              "RelativeToolTip": "Bigbot.API\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T07:37:28.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:50:10.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:03:36.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\UserService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\UserService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:51.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SettingsController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\SettingsController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\SettingsController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\SettingsController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\SettingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAewAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:20:21.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Interface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\Interface\\IUserRepository.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\Interface\\IUserRepository.cs",
+              "RelativeToolTip": "Bigbot.Core\\Interface\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:35:04.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAewAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:20:36.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LookupController.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\LookupController.cs",
+              "RelativeDocumentMoniker": "Bigbot.API\\Controllers\\LookupController.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.API\\Controllers\\LookupController.cs",
+              "RelativeToolTip": "Bigbot.API\\Controllers\\LookupController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAewAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:18:22.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ISettingsService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ISettingsService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\ISettingsService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ISettingsService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\ISettingsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:03:23.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IProfileService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IProfileService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IProfileService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IProfileService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IProfileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:03:11.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IOpenAiService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IOpenAiService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IOpenAiService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IOpenAiService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IOpenAiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:03:04.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\INotificationService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\INotificationService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\INotificationService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:02:44.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ILookupService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ILookupService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\ILookupService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\ILookupService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\ILookupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:02:29.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IFreelancerBidService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerBidService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IFreelancerBidService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerBidService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IFreelancerBidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:02:14.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IFreelancerApiService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerApiService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IFreelancerApiService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerApiService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IFreelancerApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:02:04.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IDashboardService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IDashboardService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IDashboardService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IDashboardService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IDashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:01:49.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IBidService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IBidService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IBidService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IBidService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IBidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:01:41.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IAutoBiddingService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IAutoBiddingService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IAutoBiddingService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IAutoBiddingService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IAutoBiddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:01:27.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ProfileService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\ProfileService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\ProfileService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\ProfileService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\ProfileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:19.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "OpenAiService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\OpenAiService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\OpenAiService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\OpenAiService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\OpenAiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:10.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\NotificationService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\NotificationService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:00:01.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LookupService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\LookupService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\LookupService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\LookupService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\LookupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:59:53.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FreelancerApiService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerApiService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\FreelancerApiService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\FreelancerApiService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\FreelancerApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:58:58.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\DashboardService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\DashboardService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\DashboardService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\DashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:58:48.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AutoBiddingService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\AutoBiddingService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Services\\AutoBiddingService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Services\\AutoBiddingService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Services\\AutoBiddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:58:30.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\DBModels\\User.cs",
+              "RelativeDocumentMoniker": "Bigbot.Core\\DBModels\\User.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Core\\DBModels\\User.cs",
+              "RelativeToolTip": "Bigbot.Core\\DBModels\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:58:46.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IFreelancerProjectService.cs",
+              "DocumentMoniker": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectService.cs",
+              "RelativeDocumentMoniker": "Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectService.cs",
+              "ToolTip": "D:\\Bigbot\\Bigbot\\Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectService.cs",
+              "RelativeToolTip": "Bigbot.Infrastructure\\Interfaces\\IFreelancerProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:15:40.945Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 219,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

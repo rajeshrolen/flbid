@@ -1,0 +1,14 @@
+D:\Bigbot\Bigbot\Bigbot.Core\bin\Debug\net8.0\Bigbot.Core.deps.json
+D:\Bigbot\Bigbot\Bigbot.Core\bin\Debug\net8.0\Bigbot.Core.runtimeconfig.json
+D:\Bigbot\Bigbot\Bigbot.Core\bin\Debug\net8.0\Bigbot.Core.dll
+D:\Bigbot\Bigbot\Bigbot.Core\bin\Debug\net8.0\Bigbot.Core.pdb
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.csproj.AssemblyReference.cache
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.AssemblyInfoInputs.cache
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.AssemblyInfo.cs
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.csproj.CoreCompileInputs.cache
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.dll
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\refint\Bigbot.Core.dll
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.pdb
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\Bigbot.Core.genruntimeconfig.cache
+D:\Bigbot\Bigbot\Bigbot.Core\obj\Debug\net8.0\ref\Bigbot.Core.dll

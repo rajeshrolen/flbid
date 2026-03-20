@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "5R9TAA9BIG+NHn3dp0XmFTgkytNY1fc4ciuWu9Ck6to=",
+  "Source": "Bigbot.API",
+  "BasePath": "_content/Bigbot.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

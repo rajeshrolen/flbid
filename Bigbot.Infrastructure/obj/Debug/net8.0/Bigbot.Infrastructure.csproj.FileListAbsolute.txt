@@ -1,0 +1,17 @@
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\bin\Debug\net8.0\Bigbot.Infrastructure.deps.json
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\bin\Debug\net8.0\Bigbot.Infrastructure.runtimeconfig.json
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\bin\Debug\net8.0\Bigbot.Infrastructure.dll
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\bin\Debug\net8.0\Bigbot.Infrastructure.pdb
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\bin\Debug\net8.0\Bigbot.Core.dll
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\bin\Debug\net8.0\Bigbot.Core.pdb
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.csproj.AssemblyReference.cache
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.AssemblyInfoInputs.cache
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.AssemblyInfo.cs
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.I.4A7DBB75.Up2Date
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.dll
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\refint\Bigbot.Infrastructure.dll
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.pdb
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\Bigbot.Infrastructure.genruntimeconfig.cache
+D:\Bigbot\Bigbot\Bigbot.Infrastructure\obj\Debug\net8.0\ref\Bigbot.Infrastructure.dll
